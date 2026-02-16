@@ -1,0 +1,608 @@
+## IGNORE FOR ALL REPOSITORIES ##
+# Folder and file ignores
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.orig
+*~
+*.swp
+*.swo
+.profile.ps1
+.profile.psc1
+.profile.bat
+.profile.cmd
+.profile.sh
+.profile.bash
+.profile.zsh
+.profile.zshrc
+.profile.csh
+.profile.tcsh
+.profile.fish
+.profile.fishrc
+.profile.config
+.profile.env
+.profile.dotenv
+.profile.local
+.profile.dev
+.profile.prod
+.profile.test
+.profile.stage
+.profile.backup
+.profile.tmp
+.profile.temp
+.profile.cache
+.profile.log
+.profile.history
+.profile.session
+.profile.pid
+.profile.sock
+.profile.lock
+.profile.state
+.profile.settings
+.profile.config.json
+.profile.config.xml
+.profile.config.yml
+.profile.config.yaml
+.profile.config.properties
+.profile.config.ini
+.profile.config.conf
+.profile.config.cfg
+.profile.config.txt
+.profile.config.md
+.profile.config.rst
+.profile.config.html
+.profile.config.css
+.profile.config.js
+.profile.config.ts
+.profile.config.py
+.profile.config.rb
+.profile.config.php
+.profile.config.java
+.profile.config.c
+.profile.config.cpp
+.profile.config.cs
+.profile.config.go
+.profile.config.rs
+.profile.config.swift
+.profile.config.kt
+.profile.config.scala
+.profile.config.lua
+.profile.config.sql
+.profile.config.xml
+.profile.config.json
+.profile.config.yml
+.profile.config.yaml
+.profile.config.properties
+.profile.config.ini
+.profile.config.conf
+.profile.config.cfg
+.profile.config.txt
+.profile.config.md
+.profile.config.rst
+.profile.config.html
+.profile.config.css
+.profile.config.js
+.profile.config.ts
+.profile.config.py
+.profile.config.rb
+.profile.config.php
+.profile.config.java
+.profile.config.c
+.profile.config.cpp
+.profile.config.cs
+.profile.config.go
+.profile.config.rs
+.profile.config.swift
+.profile.config.kt
+.profile.config.scala
+.profile.config.lua
+.profile.config.sql
+.profile.config.xml
+.profile.config.json
+.profile.config.yml
+.profile.config.yaml
+.profile.config.properties
+.profile.config.ini
+.profile.config.conf
+.profile.config.cfg
+.profile.config.txt
+.profile.config.md
+.profile.config.rst
+.profile.config.html
+.profile.config.css
+.profile.config.js
+.profile.config.ts
+.profile.config.py
+.profile.config.rb
+.profile.config.php
+.profile.config.java
+.profile.config.c
+.profile.config.cpp
+.profile.config.cs
+.profile.config.go
+.profile.config.rs
+.profile.config.swift
+.profile.config.kt
+.profile.config.scala
+.profile.config.lua
+.profile.config.sql
+
+## IGNORE FOR ASP.NET CORE PROJECTS ##
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio Code profiling results
+.vscode/.ropeproject/
+
+# Visual Studio 2015/2017/2019/2022 cache/options directory
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Build Results of an ATL Project
+[Dd]ebugPS/
+[Rr]eleasePS/
+dlldata.c
+
+# Benchmark Results
+BenchmarkDotNet.Artifacts/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+**/UserSecretsId
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# EF Core Migrations
+**/Migrations/00000000000000_CreateIdentitySchema.cs
+**/Migrations/00000000000000_CreateIdentitySchema.Designer.cs
+**/Migrations/00000000000000_[A-Z]*.cs
+**/Migrations/00000000000000_[A-Z]*.Designer.cs
+
+# Files built by Visual Studio
+*_i.cs
+*_p.cs
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Visual C++ cache files
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.VC.opendb
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# TFS 2012 Local Workspace
+$tf/
+
+# Guidance Automation Toolkit
+*.gpState
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+*.DotSettings
+*.userprefs
+
+# TeamCity
+_teamcity/
+
+# DotCover
+*.dcvr
+
+# Coverity
+coverity_scan.log
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# MightyMoose
+*.mm.*
+AutoTest.Net/
+
+# Web workbench
+.sass-cache/
+
+# Installshield output folder
+[Ee]xpress/
+
+# DocProject is a documentation generator add-in
+DocProject/buildhelp/
+DocProject/Help/*.HxT
+DocProject/Help/*.HxC
+DocProject/Help/*.hhc
+DocProject/Help/*.hhk
+DocProject/Help/*.hhp
+DocProject/Help/Html2
+DocProject/Help/html
+
+# Click-Once directory
+publish/
+
+# Publish Web Output
+*.[Pp]ublish.xml
+*.azurePub.xml
+*-[Cc]onfiguration.pubxml
+*.pubxml
+*.pubxml.user
+**/[Pp]ublishProfiles/*
+
+# Runtime files
+runtime/
+out/
+
+# Azure template parameter files
+*.azuredeploy.parameters.json
+
+# Azure Functions
+.localsettings.json
+
+# Kudu Sync
+.kudusync.mark
+
+# Windows Imaging (.wim)
+*.wim
+
+# map/JSON Intellisense
+*.map
+
+# Visual Studio for Mac
+.mono/
+.MacOSX/
+*.pid
+*.seed
+*.mobileprovision
+
+# Remoting temporary channels
+*.rem
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+**/Icon
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.DS_Store
+.directory
+.DS_Store?
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.nupkg
+[Cc]argo.lock
+*.pdb
+*.stackdump
+*.dmp
+*.log
+*.tmp
+*.temp
+*.cache
+*.state
+*.session
+*.pid
+*.sock
+*.lock
+*.history
+*.settings
+*.config
+*.ini
+*.conf
+*.cfg
+*.env
+*.env.local
+*.env.dev
+*.env.prod
+*.env.test
+*.env.backup
+*.env.tmp
+*.env.temp
+*.env.cache
+*.env.state
+*.env.settings
+*.env.config
+*.env.ini
+*.env.conf
+*.env.cfg
+*.env.json
+*.env.xml
+*.env.yml
+*.env.yaml
+*.env.properties
+*.env.html
+*.env.css
+*.env.js
+*.env.ts
+*.env.py
+*.env.rb
+*.env.php
+*.env.java
+*.env.c
+*.env.cpp
+*.env.cs
+*.env.go
+*.env.rs
+*.env.swift
+*.env.kt
+*.env.scala
+*.env.lua
+*.env.sql
+
+# Temporary files
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+tmp/
+temp/
+
+# Cache files
+*.cache
+.cache
+.cache/*
+.cache/**
+**/.cache
+**/.cache/**
+.cache/
+.cache/*/
+.cache/**/
+
+# State files
+*.state
+.state
+.state/*
+.state/**
+**/.state
+**/.state/**
+.state/
+.state/*/
+.state/**/
+
+# Session files
+*.session
+.session
+.session/*
+.session/**
+**/.session
+**/.session/**
+.session/
+.session/*/
+.session/**/
+
+# Log files
+*.log
+.log
+.log/*
+.log/**
+**/.log
+**/.log/**
+.log/
+.log/*/
+.log/**/
+
+# PID files
+*.pid
+.pid
+.pid/*
+.pid/**
+**/.pid
+**/.pid/**
+.pid/
+.pid/*/
+.pid/**/
+
+# Socket files
+*.sock
+.sock
+.sock/*
+.sock/**
+**/.sock
+**/.sock/**
+.sock/
+.sock/*/
+.sock/**/
+
+# Lock files
+*.lock
+.lock
+.lock/*
+.lock/**
+**/.lock
+**/.lock/**
+.lock/
+.lock/*/
+.lock/**/
+
+# Settings files
+*.settings
+.settings
+.settings/*
+.settings/**
+**/.settings
+**/.settings/**
+.settings/
+.settings/*/
+.settings/**/
+
+# Configuration files
+*.config
+.config
+.config/*
+.config/**
+**/.config
+**/.config/**
+.config/
+.config/*/
+.config/**/
+
+# Environment files
+.env
+.env.local
+.env.dev
+.env.prod
+.env.test
+.env.backup
+.env.tmp
+.env.temp
+.env.cache
+.env.state
+.env.settings
+.env.config
+.env.ini
+.env.conf
+.env.cfg
+.env.json
+.env.xml
+.env.yml
+.env.yaml
+.env.properties
+.env.html
+.env.css
+.env.js
+.env.ts
+.env.py
+.env.rb
+.env.php
+.env.java
+.env.c
+.env.cpp
+.env.cs
+.env.go
+.env.rs
+.env.swift
+.env.kt
+.env.scala
+.env.lua
+.env.sql
+
+# JSON files
+*.json
+*.json.*
+
+# XML files
+*.xml
+*.xml.*
+
+# YAML files
+*.yml
+*.yaml
+*.yml.*
+*.yaml.*
+
+# Properties files
+*.properties
+*.properties.*
+
+# INI files
+*.ini
+*.ini.*
+
+# Configuration files
+*.conf
+*.cfg
+*.conf.*
+*.cfg.*
+
+# Database files
+*.db
+*.db.*
+*.sqlite
+*.sqlite.*
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

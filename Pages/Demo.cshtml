@@ -1,0 +1,60 @@
+@page
+@model Asp.Net_26._01Without_LLM.Pages.DemoModel
+@{
+    ViewData["Title"] = "Демонстрация связей между сущностями";
+}
+
+<h1>Демонстрация связей между сущностями</h1>
+
+@if (Model.ClientBookingsWithPaymentStatus.Any())
+{
+    @foreach (var clientData in Model.ClientBookingsWithPaymentStatus)
+    {
+        <div class="card mb-3">
+            <div class="card-header">
+                <h3>Клиент: @clientData.ClientName</h3>
+                <p>Email: @clientData.ClientEmail</p>
+            </div>
+            <div class="card-body">
+                @if (clientData.Bookings.Any())
+                {
+                    <h4>Бронирования:</h4>
+                    @foreach (var booking in clientData.Bookings)
+                    {
+                        <div class="booking-item">
+                            <p><strong>Рабочее место:</strong> @booking.WorkspaceName (@booking.WorkspaceType)</p>
+                            <p><strong>Дата и время:</strong> @booking.StartDateTime.ToString("dd.MM.yyyy HH:mm") - @booking.EndDateTime.ToString("HH:mm")</p>
+                            <p><strong>Статус бронирования:</strong> @booking.BookingStatus</p>
+                            <p><strong>Общая стоимость:</strong> @booking.TotalCost руб.</p>
+                            
+                            @if (booking.PaymentStatuses.Any())
+                            {
+                                <div class="payment-statuses">
+                                    <strong>Статусы платежей:</strong>
+                                    @foreach (var paymentStatus in booking.PaymentStatuses)
+                                    {
+                                        <span class="badge @(paymentStatus == "Successful" ? "bg-success" : paymentStatus == "Pending" ? "bg-warning" : "bg-danger")">@paymentStatus</span>
+                                    }
+                                </div>
+                            }
+                            else
+                            {
+                                <p><em>Нет платежей</em></p>
+                            }
+                            
+                            <hr />
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p>У этого клиента нет бронирований.</p>
+                }
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p>Нет данных для отображения.</p>
+}
